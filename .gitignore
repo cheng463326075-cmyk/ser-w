@@ -1,0 +1,36 @@
+# Rider
+.idea/
+*.sln.iml
+
+# Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+
+# Local user-specific settings
+*.local.*
+local-settings.json
+
+# OS
+.DS_Store
+Thumbs.db

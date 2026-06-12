@@ -1,0 +1,18 @@
+{
+  "SerialPort": "COM3",
+  "BaudRate": 115200,
+  "PIDParameters": {
+    "Kp": 1.5,
+    "Ki": 0.3,
+    "Kd": 0.1,
+    "MaxOutput": 100,
+    "MinOutput": -100
+  },
+  "MotorLimits": {
+    "MaxSpeed": 3000,
+    "MaxTorque": 50,
+    "MaxCurrent": 20,
+    "MaxTemperature": 80
+  },
+  "SamplingInterval": 100
+}
